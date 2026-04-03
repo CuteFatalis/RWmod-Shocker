@@ -1,0 +1,77 @@
+{
+	"id": "Shocker",
+	"name": "The Shocker",
+	"description": "A recolored copy of The Survivor that demonstrates some custom SlugBase features.<LINE>This is a template mod for SlugBase.",
+	"features": {
+		"color": "121213",
+		"custom_colors": [
+		{
+			"name": "Body",
+			"story": "121212",
+			"arena": [ "121213", "121213", "121213", "121213" ]
+		},
+		{
+			"name": "Eyes",
+			"story": "ffffff",
+			"arena": [ "ffffff", "ffffff", "ffffff", "ffffff" ]
+		},
+		{
+			"name": "Scales",
+			"story": "22f1bc",
+			"arena": [ "22f1bc", "22f1bc", "22f1bc", "22f1bc" ]
+		}		
+],				
+
+		"select_menu_scene": "Slugcat_Shocker",
+		"select_menu_scene_ascended": "Ghost_Shocker",
+		"IsShocker": true,
+
+
+	"the_mark": true,
+	"the_glow": true,
+	"auto_grab_batflies": true,
+	"weight": 0.9,
+	"tunnel_speed": 1.6,
+	"climb_speed": 1.6,
+	"walk_speed": 1.75,
+	"crouch_stealth": 1.0,
+	"throw_skill": 2.0,
+	"lung_capacity": 1.0,
+	"loudness": 2.0,
+
+	"alignments": {
+		"Lizards": {
+			"like": -1,
+			"locked": true 
+			
+		},
+		"Scavengers": {
+			"like": -0.2,
+			"locked": false
+		}
+	},
+
+	"karma": 1,
+	"karma_cap": 4,
+
+	"has_dreams": false,
+	"use_default_dreams": false,
+
+	"food_min": 5,
+	"food_max": 11,
+	"diet": {
+		"base": "Red",
+		"corpses": 1,
+		"plants": 0.5,
+		"meat":1,
+		"overrides": {
+			
+		}
+	},
+	"world_state": "Red",
+	"timeline_after": "Red",	
+	"start_room": "SU_S01",
+	"expedition_description": "Yeeeee."
+	
+	}
+}
